@@ -1,4 +1,3 @@
-## Release Notes
 ### Version 1.4.2.1
 
 * Beautified UI
