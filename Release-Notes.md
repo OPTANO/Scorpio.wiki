@@ -7,3 +7,11 @@
 * Fixed: Lost Settings after Office update
 * Fixed: Multiple Problems with issues that switched Redmine Projects.
 * Fixed: Some minor Bugs
+
+### Version 1.5.0.1
+
+* 'Last used items' can no be searched
+* Ability to hide closed issues
+* New function to show booked hours in SCORPIO for a user defined time span
+* Fixed: SCORPIO Task Pane does not show up on start
+* Fixed: Booking on issues in new projects
